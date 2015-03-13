@@ -1,0 +1,24 @@
+# Popis
+
+Prehľad vecí, ktoré by sa dali vizualizovať.
+Pri každej položke je uvedené, ktoré metódy z Flickr API použiva (všetky metódy NEvyžadujú autentizáciu používateľa, iba api_key)
+
+Píšte všetko, čo vám napadne, radšej nech je toho veľa a potom vyberieme tie najpoužiteľnejšie.
+
+# Vizualizácie
+
+| *vizualizácia* | *metódy API* | *typ grafu (--)* | *nutno ukladať priebežne?* |
+| zastúpenie rôznych výrobcov fotoaparátov na najzaujímavejších fotkách | [[flickr.interestingness.getList|http://www.flickr.com/services/api/flickr.interestingness.getList.html]] [[flickr.photos.getExif|http://www.flickr.com/services/api/flickr.photos.getExif.html]] | line chart | ano (-) |
+| počet skupín, v ktorých sa nejlepšie fotky nachádzajú | [[flickr.interestingness.getList|http://www.flickr.com/services/api/flickr.interestingness.getList.html]] [[flickr.photos.getAllContexts|http://www.flickr.com/services/api/flickr.photos.getAllContexts.html]] | line chart ? | ano (-) |
+| počet commentov/zobrazeni, ktore maju najlepsie fotky daneho dna | [[flickr.interestingness.getList|http://www.flickr.com/services/api/flickr.interestingness.getList.html]] [[flickr.photos.getInfo|http://www.flickr.com/services/api/flickr.photos.getInfo.html]] | scatter chart | ano (-) |
+| závislosť použitie vybraných tagov od času (možno vyberať z najlepších tagov posledných dní/týždňov) (ako trendistic) | [[flickr.tags.getHotList|http://www.flickr.com/services/api/flickr.tags.getHotList.html]] [[flickr.photos.search|http://www.flickr.com/services/api/flickr.photos.search.html]] | line chart | ano |
+| vyvoj najpožívanejších tagov v dopredu dohodnutých lokáciách (napr. Česká Republika, Slovensko) (ako trendistic) | [[flickr.places.tagsForPlace|http://www.flickr.com/services/api/flickr.places.tagsForPlace.html]] | line chart | ano (-) |
+| počet použiti používateľom zadaného tagu za posledny týždeň poďľa dňa (nutné v danom momente urobiť dotazy na API) | [[flickr.photos.search|http://www.flickr.com/services/api/flickr.photos.search.html]] | line chart | nie |
+| graf miest/krajín, kde je bolo v ktorý deň najviac geotagnutých fotiek | [[flickr.places.getTopPlacesList|http://www.flickr.com/services/api/flickr.places.getTopPlacesList.html]] | line chart ? | ano (-) |
+| najgeotagovanejsie miesta daného dňa (stabilne ukazuje data zo včerajška) | [[flickr.places.getTopPlacesList|http://www.flickr.com/services/api/flickr.places.getTopPlacesList.html]] | geo chart | ano |
+| celkový počet fotiek uploadnutý v daný deň (možnosť analyzovať podľa dňa v týždni, možnosť zobraziť koľko z toho je geotagnutých) | [[flickr.photos.search|http://www.flickr.com/services/api/flickr.photos.search.html]] | line/bar chart | ano (-) |
+| Sledování lidí se zajímavými fotkami - fotky se nemění úplně každý den, vydrží v žebříčku i více dní a někdo může mít každý den fotku s vysokou "interestingness". Může se zobrazovat např. 20 nejúspěšnějších lidí za poslední měsíc s jejich "skóre" (zprůměrovat umístění jejich fotek). | [[flickr.interestingness.getList|http://www.flickr.com/services/api/flickr.interestingness.getList.html]] [[flickr.people.getInfo|http://www.flickr.com/services/api/flickr.people.getInfo.html]] | line/bar chart | ano (-) |
+
+(-) údaje sú dostupné aj spätne, ale na vizualizáviu sú porebné aj staršie informácie (a teda by to bolo priveľa dotazov naraz, ak by sme ich nemali priebežne uložené)
+
+(--) typy grafov sú napríklad na http://developers.google.com/chart/interactive/docs/gallery
