@@ -1,5 +1,3 @@
-# Přístup na server
-
 Virtuální server běží na stroji Aidike a je za NATem, takže přímý přístup zvenčí není možný.
 Z bastlixu jsou proto vytvořené reverzní ssh tunely na aisu.
 
