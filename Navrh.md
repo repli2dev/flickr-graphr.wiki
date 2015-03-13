@@ -24,7 +24,7 @@ Architektura
 
 Schéma jednotlivých vrstiev projektu a ich interakcií:
 
-[Schéma](/doc/schema-v1.1.png)
+[Schéma](https://github.com/repli2dev/flickr-graphr/blob/master/doc/schema-v1.1.png?raw=true)
 
 ### Crawler
 
