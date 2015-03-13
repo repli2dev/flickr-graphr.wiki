@@ -10,7 +10,7 @@ _Komunikace: via https://groups.google.com/forum/?fromgroups&hl=cs#!forum/flickr
 
   * [Specifikace](Specifikace)
   * [Návrh](Navrh)
-     * [Nápady, čo možno vizualizovať](napady_na_vizualizacie)
+     * [Nápady, čo možno vizualizovať](Nápady na vizualizace)
   * Dokumentace
      * [Uživatelská dokumentace](uzivatelska_dokumentace)
      * Vývojářská dokumentace
@@ -19,4 +19,4 @@ _Komunikace: via https://groups.google.com/forum/?fromgroups&hl=cs#!forum/flickr
         * [Postup nasazení](Nasazeni)
         * [Dokumentace GUI](vyvojarska_dokumentace_gui)
         * [Graphr API](GraphrAPI)
-  * [Přístupy na server](PristupBastlix )
+  * [Přístupy na server](Přístup na server)
