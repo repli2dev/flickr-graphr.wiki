@@ -12,11 +12,11 @@ _Komunikace: via https://groups.google.com/forum/?fromgroups&hl=cs#!forum/flickr
   * [Návrh](Navrh)
      * [Nápady, čo možno vizualizovať](Nápady na vizualizace)
   * Dokumentace
-     * [Uživatelská dokumentace](uzivatelska_dokumentace)
+     * [Uživatelská dokumentace](Uživatelská dokumentace)
      * Vývojářská dokumentace
-        * [Struktura a principy](vyvojarska_dokumentace )
-        * [JavaDoc](/doc/javadoc.tar.bz2)
-        * [Postup nasazení](Nasazeni)
-        * [Dokumentace GUI](vyvojarska_dokumentace_gui)
+        * [Struktura a principy](Vývojářská dokumentace)
+        * [JavaDoc](https://github.com/repli2dev/flickr-graphr/blob/master/doc/javadoc.tar.bz2?raw=true)
+        * [Postup nasazení](Nasazení)
+        * [Dokumentace GUI](Dokumentace GUI)
         * [Graphr API](GraphrAPI)
   * [Přístupy na server](Přístup na server)
